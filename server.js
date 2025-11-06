@@ -24,6 +24,6 @@ app.get('*', (req, res) => {
 
 // Start the server
 app.listen(PORT, () => {
-  console.log(`Server running at https://devops-web-app-a4hdgre7ekddhmgz.canadacentral-01.azurewebsites.net`);
+  console.log(`Server running at https://elearningproject-d0c0hqdcbvgggbak.australiaeast-01.azurewebsites.net`);
 });
 
